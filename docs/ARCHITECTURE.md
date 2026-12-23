@@ -27,7 +27,7 @@
 
 As rotas de dados exigem sessão autenticada e renovam o access token quando houver refresh token. As mensagens são deduplicadas em cache limitado por processo; o cliente deve consultar novamente após `pollingIntervalMillis`.
 
-A versão do pacote é `2.0.0`. O payload de `/health` conserva intencionalmente `version: "1.0.0"` para compatibilidade com clientes existentes.
+A versão do pacote é `2.10.0`. O payload de `/health` conserva intencionalmente `version: "1.0.0"` para compatibilidade com clientes existentes.
 
 ## Persistência e fronteiras
 

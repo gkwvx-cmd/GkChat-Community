@@ -1,7 +1,7 @@
 # GkChat Community
 ## DECLARAÇÃO DE PROPRIEDADE INTELECTUAL, DIREITOS AUTORAIS E TERMOS DE USO
 
-**Versão:** 1.0.0  
+**Versão:** 2.10.0
 **Ano:** 2026  
 **Titular:** @gkwvx-cmd  
 **Natureza:** Software proprietário  

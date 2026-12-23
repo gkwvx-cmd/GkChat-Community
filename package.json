@@ -1,6 +1,6 @@
 {
   "name": "gkchat-community",
-  "version": "2.0.0",
+  "version": "2.10.0",
   "description": "**Community YouTube Live Chat Viewer**",
   "main": "server.js",
   "directories": {
