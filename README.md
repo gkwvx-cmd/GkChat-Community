@@ -1,4 +1,4 @@
-<div align="center"><img src="assets/logo.png" alt="GkChat Community" width="700">GkChat Community
+<div align="center">  <img src="assets/logo.png" alt="GkChat Community" width="700">GkChat Community
 
 Conectando comunidades, aproximando pessoas.
 
@@ -18,7 +18,7 @@ O projeto utiliza tecnologias web modernas e uma arquitetura modular, com foco e
 
 🎬 Apresentação
 
-<div align="center"><img src="assets/interface.png" alt="Interface do GkChat Community" width="90%">Imagem demonstrativa da interface — substitua pelo screenshot real.
+<div align="center">  <img src="assets/interface.png" alt="Interface do GkChat Community" width="90%">Captura de tela da interface do GkChat Community.
 
 </div>▶️ YouTube Live Chat
 
@@ -33,7 +33,7 @@ Recursos da integração
 - Organização de mensagens e participantes.
 - Preparação para exibição de Super Chats e Super Stickers.
 
-<div align="center"><img src="assets/youtube-live-chat.png" alt="Demonstração do YouTube Live Chat" width="90%">Imagem demonstrativa — substitua por uma captura real da integração.
+<div align="center">  <img src="assets/youtube-live-chat.png" alt="Demonstração do YouTube Live Chat" width="90%">Demonstração visual da integração com YouTube Live Chat.
 
 </div>✨ Funcionalidades e tecnologias
 
@@ -46,7 +46,7 @@ Autenticação| Google OAuth 2.0 / OpenID Connect
 Proteção OAuth| PKCE S256
 Testes| Node.js Test Runner
 
-Segurança e privacidade
+🔐 Segurança e privacidade
 
 - Validação de solicitações de autenticação.
 - Proteção do fluxo OAuth com PKCE.
@@ -99,7 +99,7 @@ npm install
 
 Crie seu arquivo ".env" com as configurações necessárias para o servidor e a autenticação Google.
 
-Não publique credenciais, tokens ou segredos no GitHub.
+Importante: não publique credenciais, tokens ou segredos no GitHub.
 
 5. Iniciar o servidor
 
@@ -151,7 +151,7 @@ Consulte o arquivo "COPYRIGHT.md" para conhecer os termos completos.
 
 ⚖️ Aviso de independência
 
-GkChat Community é um projeto independente.
+O GkChat Community é um projeto independente.
 
 Não é um produto oficial do Google ou do YouTube, não representa essas empresas e não possui afiliação oficial com elas.
 
@@ -159,13 +159,10 @@ Google, YouTube e suas respectivas marcas pertencem aos seus titulares.
 
 👨‍💻 Créditos
 
-Desenvolvimento e titularidade: @gkwvx-cmd
-
-Projeto: GkChat Community
-
-Versão: 2.10.0
-
-Licença: Proprietária — Todos os direitos reservados.
+- Desenvolvimento e titularidade: @gkwvx-cmd
+- Projeto: GkChat Community
+- Versão: 2.10.0
+- Licença: Proprietária — Todos os direitos reservados.
 
 ---
 
