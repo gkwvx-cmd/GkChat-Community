@@ -1,23 +1,26 @@
-const express = require("express");
-const path = require("path");
+require("dotenv").config();
 
-const app = express();
-const PORT = process.env.PORT || 3000;
+const { loadConfig } = require("./src/config/env");
+const createApp = require("./src/app");
+const logger = require("./src/logger");
 
-app.use(express.json());
-app.use(express.static(path.join(__dirname, "public")));
-
-app.get("/health", (req, res) => {
-    res.json({
-        application: "GkChat Community",
-        version: "1.0.0",
-        status: "online"
+const config = loadConfig();
+const app = createApp(config);
+const server = app.listen(config.port, config.host, () => {
+    logger.info("server_started", {
+        application: config.application,
+        version: config.version,
+        host: config.host,
+        port: config.port
     });
 });
 
-app.listen(PORT, "0.0.0.0", () => {
-    console.log("----------------------------------");
-    console.log("       GKCHAT COMMUNITY");
-    console.log("----------------------------------");
-    console.log(`Servidor: http://localhost:${PORT}`);
+server.on("error", (error) => {
+    logger.error("server_start_failed", {
+        errorName: error.name,
+        errorCode: error.code,
+        host: config.host,
+        port: config.port
+    });
+    process.exitCode = 1;
 });

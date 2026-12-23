@@ -1,14 +1,14 @@
 {
   "name": "gkchat-community",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "**Community YouTube Live Chat Viewer**",
-  "main": "index.js",
+  "main": "server.js",
   "directories": {
     "doc": "docs",
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test",
     "start": "node server.js"
   },
   "repository": {
@@ -23,8 +23,16 @@
     "url": "https://github.com/gkwvx-cmd/GkChat-Community/issues"
   },
   "homepage": "https://github.com/gkwvx-cmd/GkChat-Community#readme",
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "googleapis": "^191.0.0"
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.19.0",
+    "googleapis": "^191.0.0",
+    "helmet": "^9.0.0"
   }
 }

@@ -8,6 +8,10 @@ node_modules/
 client_secret.json
 token.json
 credentials.json
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
 
 # Chaves privadas
 *.pem
