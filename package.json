@@ -1,0 +1,30 @@
+{
+  "name": "gkchat-community",
+  "version": "1.0.0",
+  "description": "**Community YouTube Live Chat Viewer**",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gkwvx-cmd/GkChat-Community.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gkwvx-cmd/GkChat-Community/issues"
+  },
+  "homepage": "https://github.com/gkwvx-cmd/GkChat-Community#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "googleapis": "^191.0.0"
+  }
+}

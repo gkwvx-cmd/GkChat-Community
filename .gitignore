@@ -1,0 +1,32 @@
+# Dependências
+node_modules/
+
+# Credenciais e autenticação
+.env
+.env.*
+!.env.example
+client_secret.json
+token.json
+credentials.json
+
+# Chaves privadas
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Backups
+*.backup
+*.backup-*
+*.tar.gz
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

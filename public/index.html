@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101114">
+    <title>GkChat Community</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">G</div>
+            <div>
+                <h1>GkChat <span>Community</span></h1>
+                <p>Community YouTube Live Chat Viewer</p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+            <span class="connection">
+                <span class="dot" id="serverDot"></span>
+                <span id="serverStatus">Verificando servidor...</span>
+            </span>
+            <button id="themeToggle" aria-label="Alternar tema">☀️</button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <section class="chat-panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Live Chat</h2>
+                    <p>Mensagens da transmissão ao vivo</p>
+                </div>
+                <span class="live-badge">● LIVE CHAT</span>
+            </div>
+
+            <div class="empty-state">
+                <div class="empty-icon">💬</div>
+                <h3>Seu chat começa aqui</h3>
+                <p>
+                    Quando uma transmissão estiver conectada,
+                    as mensagens aparecerão nesta área.
+                </p>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" placeholder="Aguardando conexão..." disabled>
+                <button disabled>Enviar</button>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <section class="info-card">
+                <span class="card-icon">📡</span>
+                <h3>Conexão</h3>
+                <strong id="serverState">Verificando...</strong>
+                <p id="serverDetails">Aguardando resposta do servidor.</p>
+            </section>
+
+            <section class="info-card">
+                <span class="card-icon">👥</span>
+                <h3>Participantes</h3>
+                <strong>0</strong>
+                <p>Autores identificados</p>
+            </section>
+
+            <section class="info-card">
+                <span class="card-icon">⭐</span>
+                <h3>Super Chats</h3>
+                <strong>0</strong>
+                <p>Mensagens destacadas</p>
+            </section>
+
+            <section class="about-card">
+                <h3>Sobre o GkChat</h3>
+                <p>
+                    Um visualizador comunitário de YouTube Live Chat,
+                    desenvolvido para personalização e extensibilidade.
+                </p>
+                <span>GkChat Community · v1.0.0</span>
+            </section>
+        </aside>
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>
