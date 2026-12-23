@@ -13,7 +13,7 @@ O GkChat Community é um projeto independente de visualização e acompanhamento
 - Permitir futuras extensões por plugins.
 - Facilitar a instalação e utilização pela comunidade.
 
-## Tecnologias planejadas
+## Tecnologias previstas
 
 - HTML, CSS e JavaScript.
 - Node.js.
@@ -31,15 +31,31 @@ O projeto adotará boas práticas de segurança:
 - SHA-256 para verificação de integridade quando aplicável.
 - Nenhuma credencial privada deverá ser publicada no repositório.
 
-## Arquitetura planejada
+## Arquitetura atual
 
-- `public/` — interface web.
-- `src/core/` — componentes centrais.
-- `src/plugins/` — sistema de plugins.
-- `src/routes/` — rotas do servidor.
-- `src/services/` — serviços e integrações.
-- `docs/` — documentação.
-- `tests/` — testes automatizados.
+- `server.js` — inicialização HTTP.
+- `src/config/env.js` — configuração e validação das variáveis de ambiente.
+- `src/app.js` — composição do Express e arquivos estáticos.
+- `src/routes/` — health, OAuth, YouTube e leitura do live chat.
+- `src/services/` — OAuth Google, armazenamento SQLite e serviços YouTube.
+- `src/middleware/` — autenticação, logs, origem de requisições e erros.
+- `src/logger.js` — logs estruturados em JSON.
+- `public/` — interface web existente.
+- `tests/` — testes nativos do Node.js com integrações externas simuladas.
+
+As rotas protegidas usam o escopo somente leitura do YouTube. O painel oferece
+conexão e desconexão da conta; a seleção de transmissão e a renderização das
+mensagens no chat visual ainda não estão integradas à interface.
+
+## Execução e testes
+
+Requer Node.js 22 ou superior. Consulte [docs/INSTALLATION.md](./docs/INSTALLATION.md)
+para configurar o ambiente e OAuth. Inicie com `npm start` ou `node server.js`;
+execute os testes com `npm test`. Sem credenciais OAuth, o servidor mantém a
+interface e `/health` disponíveis, mas deixa as rotas Google indisponíveis.
+
+O workflow de CI executa testes e verificações em pushes e pull requests para
+`main`; ele não publica nem implanta o projeto.
 
 ## Status
 

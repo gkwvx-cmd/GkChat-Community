@@ -22,9 +22,20 @@
                 <span class="dot" id="serverDot"></span>
                 <span id="serverStatus">Verificando servidor...</span>
             </span>
+            <div class="auth-controls">
+                <span id="authStatus" role="status" aria-live="polite">Verificando autenticação...</span>
+                <a id="connectGoogle" class="auth-button" href="/api/auth/google" hidden>
+                    Conectar com Google
+                </a>
+                <button id="disconnectGoogle" class="auth-button secondary" type="button" hidden>
+                    Desconectar
+                </button>
+            </div>
             <button id="themeToggle" aria-label="Alternar tema">☀️</button>
         </div>
     </header>
+
+    <p id="authError" class="auth-error" role="alert" hidden></p>
 
     <main class="dashboard">
         <section class="chat-panel">
@@ -79,7 +90,7 @@
                     Um visualizador comunitário de YouTube Live Chat,
                     desenvolvido para personalização e extensibilidade.
                 </p>
-                <span>GkChat Community · v1.0.0</span>
+                <span>GkChat Community · v2.0.0</span>
             </section>
         </aside>
     </main>
